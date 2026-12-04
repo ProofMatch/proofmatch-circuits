@@ -1,0 +1,4 @@
+node_modules/
+circuits/build/*.wtns
+circuits/build/vk_arg.json
+circuits/build/fixtures.rs
