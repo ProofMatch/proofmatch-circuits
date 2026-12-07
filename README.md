@@ -8,7 +8,7 @@ Developers building a Stellar proof-of-funds flow who need the circuit, the prov
 
 Status: demo on Stellar testnet. Not audited; see the trust assumptions below.
 
-Part of the ProofMatch trio: [proofmatch-circuits](https://github.com/silky50882748y/proofmatch-circuits) → [proofmatch-contracts](https://github.com/silky50882748y/proofmatch-contracts) → [proofmatch-app](https://github.com/silky50882748y/proofmatch-app).
+Part of the ProofMatch trio: [proofmatch-circuits](https://github.com/ProofMatch/proofmatch-circuits) → [proofmatch-contracts](https://github.com/ProofMatch/proofmatch-contracts) → [proofmatch-app](https://github.com/ProofMatch/proofmatch-app).
 
 ## Circuit
 
