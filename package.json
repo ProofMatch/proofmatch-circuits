@@ -2,6 +2,13 @@
   "name": "proofmatch-circuits",
   "private": true,
   "type": "module",
-  "scripts": { "setup": "./scripts/setup.sh", "export": "node scripts/soroban_args.js" },
-  "dependencies": { "circomlib": "2.0.5", "snarkjs": "0.7.6" }
+  "scripts": {
+    "setup": "./scripts/setup.sh",
+    "export": "node scripts/soroban_args.js",
+    "test": "node --test --test-force-exit scripts/*.test.js"
+  },
+  "dependencies": {
+    "circomlib": "2.0.5",
+    "snarkjs": "0.7.6"
+  }
 }
